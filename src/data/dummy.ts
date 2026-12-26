@@ -12,8 +12,8 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "홍길동",
-  bio: "일상과 작업을 기록하는 크리에이터",
+  name: "bmc log",
+  bio: "AI BABY",
   imageUrl: "/avatar.svg",
 };
 
