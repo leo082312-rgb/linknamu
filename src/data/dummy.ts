@@ -14,7 +14,7 @@ export type LinkItem = {
 export const profile: Profile = {
   name: "bmc log",
   bio: "AI BABY",
-  imageUrl: "/avatar.svg",
+  imageUrl: "/profile.jpg",
 };
 
 export const links: LinkItem[] = [
