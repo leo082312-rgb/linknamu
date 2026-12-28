@@ -46,7 +46,7 @@ export default function LinkList({ links }: { links: LinkItem[] }) {
   }
 
   return (
-    <ul className="mt-10 flex flex-col gap-5">
+    <ul className="mt-12 flex flex-col gap-5 sm:gap-6">
       {links.map((link) => (
         <li key={link.id}>
           <LinkCard link={link} count={counts[link.id] ?? 0} onClick={() => handleClick(link.id)} />

@@ -15,12 +15,15 @@ export default function LinkCard({ link, count, onClick }: Props) {
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       onClick={onClick}
-      className="flex w-full items-center justify-between rounded-2xl border border-zinc-200 bg-white px-5 py-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md active:translate-y-0"
+      className="group flex w-full items-center justify-between rounded-3xl border border-white/70 bg-white/40 px-6 py-5 shadow-[0_8px_24px_-12px_rgb(150_100_60_/_0.25)] backdrop-blur-xl transition duration-300 ease-out hover:bg-white/55 hover:shadow-[0_12px_28px_-12px_rgb(150_100_60_/_0.32)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700/40 active:scale-[0.99]"
     >
-      <span className="font-semibold text-zinc-900">{link.title}</span>
+      <span className="font-semibold text-stone-800">{link.title}</span>
       <span className="flex items-center gap-3">
-        <span className="text-xs tabular-nums text-zinc-400">{count.toLocaleString("ko-KR")}회</span>
-        <span aria-hidden className="text-zinc-400">
+        <span className="text-xs tabular-nums text-stone-400">{count.toLocaleString("ko-KR")}회</span>
+        <span
+          aria-hidden
+          className="text-stone-400 transition-transform duration-300 ease-out group-hover:translate-x-0.5"
+        >
           →
         </span>
       </span>
