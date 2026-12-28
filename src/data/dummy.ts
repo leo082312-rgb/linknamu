@@ -7,6 +7,7 @@ export type Profile = {
 
 export type LinkItem = {
   id: string;
+  emoji: string;
   title: string;
   url: string;
 };
@@ -18,7 +19,7 @@ export const profile: Profile = {
 };
 
 export const links: LinkItem[] = [
-  { id: "1", title: "Instagram", url: "https://www.instagram.com/bmclog_official/" },
-  { id: "2", title: "블로그", url: "https://blog.naver.com/bmclog_official" },
-  { id: "3", title: "이메일", url: "mailto:leo082312@gmail.com" },
+  { id: "1", emoji: "📸", title: "Instagram", url: "https://www.instagram.com/bmclog_official/" },
+  { id: "2", emoji: "✍️", title: "블로그", url: "https://blog.naver.com/bmclog_official" },
+  { id: "3", emoji: "✉️", title: "이메일", url: "mailto:leo082312@gmail.com" },
 ];

@@ -8,7 +8,7 @@ export default function Home() {
       <div className="w-full max-w-[26rem]">
         <ProfileHeader profile={profile} />
         <LinkList links={links} />
-        <p className="mt-12 text-center text-xs tracking-wide text-stone-400">linknamu</p>
+        <p className="mt-12 text-center text-xs tracking-wide text-slate-500">linknamu</p>
       </div>
     </main>
   );
